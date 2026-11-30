@@ -1,6 +1,6 @@
 {
   "success": true,
-  "lastUpdated": "2026-11-28T03:59:42.135Z",
+  "lastUpdated": "2026-11-30T03:27:03.987Z",
   "count": 822,
   "totalScanned": 7372,
   "stats": {
@@ -9,7 +9,7 @@
     "withoutGrowthData": 47,
     "withDividendHistory": 822,
     "avgDividendYears": "12.9",
-    "durationMinutes": "12.60"
+    "durationMinutes": "13.57"
   },
   "sectors": [
     {
@@ -34717,7 +34717,7 @@
       "paymentDate": "12/07/2026",
       "growthRate": "21.66%",
       "growthSource": "Analyst Forecast",
-      "description": "Cathay General Bancorp (Nasdaq: CATY) is the holding company for Cathay Bank. Cathay General Bancorp's website is at www.cathaygeneralbancorp.com. Founded in 1962, Cathay Bank offers a wide range of financial services and currently operates over 60 branches across the nation in California, New York, Washington, Texas, Illinois, Massachusetts, Maryland, Nevada, and New Jersey. Overseas, it has a branch in Hong Kong, and representative offices in Beijing, Shanghai, Taipei, and Ho Chi Minh City.",
+      "description": "Cathay General Bancorp is a publicly traded company (Nasdaq: CATY) and is the holding company for Cathay Bank, a state-chartered bank. Cathay General Bancorp's website is at www.cathaygeneralbancorp.com. Founded in 1962, Cathay Bank offers a wide range of financial services and currently operates over 60 branches across the nation in California, New York, Washington, Texas, Illinois, Massachusetts, Maryland, Nevada, and New Jersey. Overseas, it has a branch in Hong Kong, and representative offices in Beijing, Shanghai, Taipei, and Ho Chi Minh City.",
       "dividendHistory": [
         {
           "year": "1991",
@@ -50949,7 +50949,7 @@
       "paymentDate": "09/15/2026",
       "growthRate": "27.78%",
       "growthSource": "Analyst Forecast",
-      "description": "CSX, based in Jacksonville, Florida, is a premier transportation company. It provides rail, intermodal and rail-to-truck transload services and solutions to customers across a broad array of markets, including energy, industrial, construction, agricultural, and consumer products. For nearly 200 years, CSX has played a critical role in the nation's economic expansion and industrial development. Its network connects every major metropolitan area in the eastern United States, where nearly two-thirds of the nation's population resides. It also links approximately 250 short-line railroads and more than 70 ocean, river and lake ports with major population centers and farming towns alike.",
+      "description": "CSX, based in Jacksonville, Florida, is a premier transportation company. It provides rail, intermodal and rail-to-truck transload services and solutions to customers across a broad array of markets, including energy, industrial, construction, agricultural and consumer products. For nearly 200 years, CSX has played a critical role in the nation's economic expansion and industrial development. Its network connects every major metropolitan area in the eastern United States, where nearly two-thirds of the nation's population resides. It also connects approximately 250 short-line railroads and more than 70 ocean, river and lake ports with major population centers and farming towns alike.",
       "dividendHistory": [
         {
           "year": "2000",
@@ -53101,9 +53101,9 @@
       "annualDividend": "$0.66",
       "exDividendDate": "10/08/2026",
       "paymentDate": "10/15/2026",
-      "growthRate": "-1.6%",
+      "growthRate": "-2.1%",
       "growthSource": "4yr Revenue CAGR",
-      "description": "Ingles Markets, Incorporated is a leading grocer with operations in six southeastern states. Headquartered in Asheville, North Carolina, the Company operates 198 supermarkets. In conjunction with its supermarket operations, the Company operates neighborhood shopping centers, most of which contain an Ingles supermarket. The Company also owns a fluid dairy facility that supplies Ingles supermarkets and unaffiliated customers.",
+      "description": "Ingles Markets, Incorporated is a leading grocer with operations in six southeastern states. Headquartered in Asheville, North Carolina, the Company operates 194 supermarkets. At September 26, 2026, three stores temporarily closed due to damage sustained in Hurricane Helene remained closed but are expected to reopen at various times in 2027 or in 2028. In conjunction with its supermarket operations, the Company operates neighborhood shopping centers, most of which contain an Ingles supermarket. The Company also owns a fluid dairy facility that supplies Ingles supermarkets and unaffiliated customers.",
       "dividendHistory": [
         {
           "year": "1988",
