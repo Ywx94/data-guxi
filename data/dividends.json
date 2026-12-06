@@ -1,15 +1,15 @@
 {
   "success": true,
-  "lastUpdated": "2026-12-05T03:43:20.846Z",
-  "count": 808,
+  "lastUpdated": "2026-12-06T03:20:40.618Z",
+  "count": 807,
   "totalScanned": 7333,
   "stats": {
-    "totalDividendStocks": 808,
-    "withGrowthData": 770,
+    "totalDividendStocks": 807,
+    "withGrowthData": 769,
     "withoutGrowthData": 38,
-    "withDividendHistory": 808,
+    "withDividendHistory": 807,
     "avgDividendYears": "13.0",
-    "durationMinutes": "15.41"
+    "durationMinutes": "15.77"
   },
   "sectors": [
     {
@@ -45,11 +45,11 @@
       "count": 20
     },
     {
-      "name": "Consumer Staples",
-      "count": 17
+      "name": "Utilities",
+      "count": 16
     },
     {
-      "name": "Utilities",
+      "name": "Consumer Staples",
       "count": 16
     },
     {
@@ -187,10 +187,6 @@
       "count": 6
     },
     {
-      "name": "Beverages (Production/Distribution)",
-      "count": 6
-    },
-    {
       "name": "Major Chemicals",
       "count": 6
     },
@@ -216,6 +212,10 @@
     },
     {
       "name": "Other Consumer Services",
+      "count": 5
+    },
+    {
+      "name": "Beverages (Production/Distribution)",
       "count": 5
     },
     {
@@ -10304,76 +10304,6 @@
       "dividendGrowth": {
         "rate": "12.2%",
         "years": 6
-      }
-    },
-    {
-      "symbol": "WVVIP",
-      "name": "Willamette Valley Vineyards, Inc. Series A Redeemable Preferred Stock",
-      "price": "$2.80",
-      "marketCap": "13,942,681",
-      "sector": "Consumer Staples",
-      "industry": "Beverages (Production/Distribution)",
-      "dividendYield": "7.86%",
-      "annualDividend": "$0.22",
-      "exDividendDate": "12/05/2025",
-      "paymentDate": "12/31/2025",
-      "growthRate": "2.3%",
-      "growthSource": "4yr Revenue CAGR",
-      "description": "Founded in 1983 by President Jim Bernau with the dream of creating world-class Pinot Noir while serving as stewards of the land, Willamette Valley Vineyards has grown from a bold idea into one of the region's leading wineries, earning the title 'One of America's Great Pinot Noir Producers' from Wine Enthusiast Magazine. In addition, all the vineyards have been certified sustainable through LIVE and Salmon-Safe programs. With 1,000 acres under vine, Willamette farms its Estate winery in the Salem Hills, sparkling winery Domaine Willamette in the Dundee Hills, pioneering Tualatin Estate Vineyard near Forest Grove and Elton Vineyard in the Eola-Amity Hills. The winery has expanded recently to include nine tasting rooms in Oregon, Washington and California - growth made possible by the stock ownership of many wine enthusiasts.",
-      "dividendHistory": [
-        {
-          "year": "2015",
-          "amount": "$0.06"
-        },
-        {
-          "year": "2016",
-          "amount": "$0.22"
-        },
-        {
-          "year": "2017",
-          "amount": "$0.22"
-        },
-        {
-          "year": "2018",
-          "amount": "$0.22"
-        },
-        {
-          "year": "2019",
-          "amount": "$0.22"
-        },
-        {
-          "year": "2020",
-          "amount": "$0.22"
-        },
-        {
-          "year": "2021",
-          "amount": "$0.22"
-        },
-        {
-          "year": "2022",
-          "amount": "$0.22"
-        },
-        {
-          "year": "2023",
-          "amount": "$0.22"
-        },
-        {
-          "year": "2024",
-          "amount": "$0.22"
-        },
-        {
-          "year": "2025",
-          "amount": "$0.22"
-        },
-        {
-          "year": "2026",
-          "amount": "$0.22"
-        }
-      ],
-      "dividendYears": 12,
-      "dividendGrowth": {
-        "rate": "12.5%",
-        "years": 11
       }
     },
     {
