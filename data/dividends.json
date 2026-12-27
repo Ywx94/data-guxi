@@ -1,15 +1,15 @@
 {
   "success": true,
-  "lastUpdated": "2026-12-26T02:20:07.819Z",
-  "count": 800,
+  "lastUpdated": "2026-12-27T01:29:32.501Z",
+  "count": 799,
   "totalScanned": 6942,
   "stats": {
-    "totalDividendStocks": 800,
-    "withGrowthData": 761,
+    "totalDividendStocks": 799,
+    "withGrowthData": 760,
     "withoutGrowthData": 39,
-    "withDividendHistory": 800,
+    "withDividendHistory": 799,
     "avgDividendYears": "13.2",
-    "durationMinutes": "13.71"
+    "durationMinutes": "12.42"
   },
   "sectors": [
     {
@@ -37,12 +37,12 @@
       "count": 21
     },
     {
-      "name": "Health Care",
+      "name": "Telecommunications",
       "count": 20
     },
     {
-      "name": "Telecommunications",
-      "count": 20
+      "name": "Health Care",
+      "count": 19
     },
     {
       "name": "Consumer Staples",
@@ -211,10 +211,6 @@
       "count": 5
     },
     {
-      "name": "Medical/Dental Instruments",
-      "count": 5
-    },
-    {
       "name": "Other Consumer Services",
       "count": 5
     },
@@ -256,6 +252,10 @@
     },
     {
       "name": "Electric Utilities: Central",
+      "count": 4
+    },
+    {
+      "name": "Medical/Dental Instruments",
       "count": 4
     },
     {
@@ -9514,120 +9514,6 @@
       "dividendGrowth": {
         "rate": "-0.6%",
         "years": 4
-      }
-    },
-    {
-      "symbol": "XRAY",
-      "name": "DENTSPLY SIRONA Inc. Common Stock",
-      "price": "$7.79",
-      "marketCap": "1,543,617,152",
-      "sector": "Health Care",
-      "industry": "Medical/Dental Instruments",
-      "dividendYield": "8.23%",
-      "annualDividend": "$0.64",
-      "exDividendDate": "12/26/2025",
-      "paymentDate": "01/09/2026",
-      "growthRate": "-23.96%",
-      "growthSource": "Analyst Forecast",
-      "description": "Dentsply Sirona is the world's largest diversified manufacturer of professional dental products and technologies, with over a century of innovation and service to the dental industry and patients worldwide. Dentsply Sirona develops, manufactures, and markets a comprehensive solutions offering including dental and oral health products as well as other consumable medical devices under a strong portfolio of world-class brands. Dentsply Sirona's innovative products provide high-quality, effective and connected solutions to advance patient care and deliver better and safer dental care. Dentsply Sirona is headquartered in Charlotte, North Carolina. The Company's shares are listed in the United States on Nasdaq under the symbol XRAY. Visit www.dentsplysirona.com for more information about Dentsply Sirona and its products.",
-      "dividendHistory": [
-        {
-          "year": "1994",
-          "amount": "$0.15"
-        },
-        {
-          "year": "1995",
-          "amount": "$0.31"
-        },
-        {
-          "year": "1996",
-          "amount": "$0.34"
-        },
-        {
-          "year": "1997",
-          "amount": "$0.34"
-        },
-        {
-          "year": "1998",
-          "amount": "$0.21"
-        },
-        {
-          "year": "1999",
-          "amount": "$0.23"
-        },
-        {
-          "year": "2000",
-          "amount": "$0.26"
-        },
-        {
-          "year": "2001",
-          "amount": "$0.27"
-        },
-        {
-          "year": "2002",
-          "amount": "$0.18"
-        },
-        {
-          "year": "2003",
-          "amount": "$0.05"
-        },
-        {
-          "year": "2013",
-          "amount": "$0.13"
-        },
-        {
-          "year": "2014",
-          "amount": "$0.27"
-        },
-        {
-          "year": "2015",
-          "amount": "$0.29"
-        },
-        {
-          "year": "2016",
-          "amount": "$0.31"
-        },
-        {
-          "year": "2017",
-          "amount": "$0.35"
-        },
-        {
-          "year": "2018",
-          "amount": "$0.35"
-        },
-        {
-          "year": "2019",
-          "amount": "$0.38"
-        },
-        {
-          "year": "2020",
-          "amount": "$0.40"
-        },
-        {
-          "year": "2021",
-          "amount": "$0.43"
-        },
-        {
-          "year": "2022",
-          "amount": "$0.50"
-        },
-        {
-          "year": "2023",
-          "amount": "$0.56"
-        },
-        {
-          "year": "2024",
-          "amount": "$0.64"
-        },
-        {
-          "year": "2025",
-          "amount": "$0.64"
-        }
-      ],
-      "dividendYears": 23,
-      "dividendGrowth": {
-        "rate": "4.8%",
-        "years": 31
       }
     },
     {
