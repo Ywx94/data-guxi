@@ -1,6 +1,6 @@
 {
   "success": true,
-  "lastUpdated": "2026-12-27T01:29:32.501Z",
+  "lastUpdated": "2026-12-28T02:13:34.238Z",
   "count": 799,
   "totalScanned": 6942,
   "stats": {
@@ -9,7 +9,7 @@
     "withoutGrowthData": 39,
     "withDividendHistory": 799,
     "avgDividendYears": "13.2",
-    "durationMinutes": "12.42"
+    "durationMinutes": "15.00"
   },
   "sectors": [
     {
